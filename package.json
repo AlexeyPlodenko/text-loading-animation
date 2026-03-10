@@ -1,0 +1,16 @@
+{
+  "name": "text-loading-animation",
+  "version": "1.0.0",
+  "description": "A simple text loading animation for your website.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "loading",
+    "animation",
+    "text"
+  ],
+  "author": "",
+  "license": "ISC"
+}
